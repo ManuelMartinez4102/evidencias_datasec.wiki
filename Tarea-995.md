@@ -104,3 +104,10 @@ Error de formato en cadenas: cuando las aplicaciones no validan los datos de ent
 
 ### La Evaluación de Impacto de la Protección de Datos ayuda a las organizaciones a alcanzar la conformidad con estándares como ISO 27001, mejorar su reputación y ofrecer confianza a sus clientes y partes interesadas, además de reducir o eliminar el riesgo de sanciones por infracciones a las normas.
 
+# Fuentes 
+#### Financial Crime Academy. (2023, 11 diciembre). Definición de fuentes de riesgo de seguridad de la información: Gestión de riesgos de seguridad de la. Financial Crime Academy. https://financialcrimeacademy.org/es/definicion-de-fuentes-de-riesgo-de-seguridad-de-la-informacion-gestion-de-riesgos-de-seguridad-de-la-informacion-paso-1/#:~:text=El%20t%C3%A9rmino%20riesgo%20de%20seguridad,a%20la%20reputaci%C3%B3n%20y%20otros.
+#### Aakurathi, S. K. (2021, 14 diciembre). The Security, Functionality, and Usability triangle. Medium. https://srujan-aakurathi.medium.com/the-security-functionality-and-usability-triangle-b162adf7564a
+#### ¿Qué es la autenticación multifactor? - Explicación de la autenticación multifactor - AWS. (s. f.-b). Amazon Web Services, Inc. https://aws.amazon.com/es/what-is/mfa/
+#### Santander, B. (s. f.). Vulnerabilidad. Banco Santander. https://www.bancosantander.es/glosario/vulnerabilidad-informatica#:~:text=En%20inform%C3%A1tica%2C%20una%20vulnerabilidad%20es,malintencionada%20para%20comprometer%20su%20seguridad.
+#### Eee. (2022, October 7). Qué es una evaluación de impacto de la protección de datos y qué pasos seguir para realizarla. Escuela Europea De Excelencia. https://www.escuelaeuropeaexcelencia.com/2022/10/que-es-una-evaluacion-de-impacto-de-la-proteccion-de-datos-y-que-pasos-seguir-para-realizarla/
+#### AMENAZAS INFORMÁTICAS Y SEGURIDAD DE LA INFORMACIÓN. (s. f.). César H. Tarazona T.*. Recuperado 23 de enero de 2024, de https://core.ac.uk/download/pdf/230095193.pdf
