@@ -1,0 +1,68 @@
+# conceptos básicos de seguridad
+
+
+## CIA triad
+
+### La Triada de la CIA es un modelo ampliamente reconocido en el mundo de la seguridad de la información. Este modelo se utiliza para guiar las políticas de seguridad en organizaciones y sistemas informáticos. La triada está compuesta por tres componentes fundamentales:
+
+
+### Confidencialidad: Asegura que la información es accesible solo para aquellos autorizados a tener acceso.
+### Integridad: Garantiza que la información es precisa y confiable, y que no ha sido alterada de manera no autorizada.
+### Disponibilidad: Se refiere a que la información y los recursos estén disponibles para los usuarios autorizados cuando lo necesiten.
+
+### Estos tres pilares son fundamentales para proteger los sistemas de información contra una variedad de amenazas, desde ataques cibernéticos hasta desastres naturales.
+
+### La Confidencialidad es uno de los pilares de la Triada de la CIA y se refiere a la protección de la información para que solo sea accesible a personas autorizadas. Es crucial para mantener la privacidad y seguridad de los datos sensibles. Las medidas para asegurar la confidencialidad incluyen:
+
+### * Control de acceso: Restringir el acceso a la información a usuarios autorizados.
+### * Encriptación: Proteger los datos mediante algoritmos de cifrado.
+### * Autenticación y autorización: Verificar la identidad de los usuarios y otorgar permisos adecuados.
+
+### La Integridad es otro componente esencial de la Triada de la CIA. Se enfoca en asegurar que la información sea precisa y no haya sido alterada de forma no autorizada. La integridad es vital para mantener la confiabilidad y exactitud de los datos. Algunas estrategias para proteger la integridad incluyen:
+
+###  * Controles de cambio: Procesos para gestionar modificaciones en los datos o sistemas.
+###  * Checksums y firmas digitales: Para verificar que los datos no han sido alterados.
+###  * Backups regulares: Para restaurar la información en caso de corrupción o pérdida.
+
+### La Disponibilidad es el tercer pilar de la Triada de la CIA y se centra en asegurar que la información y los recursos estén disponibles para los usuarios autorizados cuando los necesiten. La disponibilidad es crucial para el funcionamiento eficiente de cualquier sistema de información. Las medidas para garantizar la disponibilidad incluyen:
+
+###  * Mantenimiento de hardware y software: Asegurar que los sistemas estén operativos y actualizados.
+###  * Planes de recuperación ante desastres: Estrategias para restaurar sistemas y datos después de un incidente.
+###  * Redundancia y balanceo de carga: Para prevenir interrupciones del servicio y sobrecargas.
+
+
+## Usability triangle
+
+![](https://miro.medium.com/v2/resize:fit:808/1*tN9HwPDvRECmxGS7Kq0law.jpeg)
+
+
+El nivel de seguridad en cualquier sistema se puede definir por la fortaleza de tres componentes:
+
+### Funcionalidad:- El conjunto de características proporcionadas por el sistema.
+### Usabilidad: - Los componentes de la GUI utilizados para diseñar el sistema para facilitar su uso.
+### Seguridad:- Restricciones impuestas al acceso a los componentes del sistema.
+
+### La relación entre estos tres componentes se demuestra mediante el uso de un triángulo porque "el aumento o la disminución de cualquiera de los componentes afecta automáticamente a los otros dos componentes".
+
+## riesgo
+
+### El término riesgo de seguridad de la información se refiere al daño potencial causado por ataques a los sistemas de TI. El riesgo de TI incluye una amplia gama de eventos potenciales, como violaciones de datos, acciones de cumplimiento normativo, costos financieros, daños a la reputación y otros. Aunque los términos riesgo y amenaza se usan con frecuencia indistintamente, no son sinónimos. Riesgo es un término más abstracto: algo que puede o no ocurrir. Una amenaza es un peligro específico y presente.
+
+## MFA
+
+### La autenticación multifactor (MFA) es un proceso de registro en varios pasos que requiere que los usuarios ingresen algo más de información que simplemente una contraseña. Por ejemplo, junto con la contraseña, los usuarios deberán ingresar un código que se envía a su correo electrónico, responder a una pregunta secreta o escanear una huella dactilar. Una segunda forma de autenticación puede ayudar a evitar el acceso no autorizado a una cuenta si la contraseña del sistema se ha visto expuesta.
+
+###¿Por qué es necesaria la autenticación multifactor (MFA)?
+###La seguridad digital es fundamental en el mundo de hoy, ya que tanto empresas como usuarios almacenan información confidencial en línea. Todo el mundo interactúa con aplicaciones, servicios y datos que se almacenan en Internet mediante cuentas en línea. Una filtración o mal uso de esta información en línea puede tener consecuencias graves en el mundo real, como un robo financiero, una interrupción de la actividad empresarial o la pérdida de privacidad.
+
+###Aunque las contraseñas protegen los activos digitales, esta protección no es suficiente. Los ciberdelincuentes expertos intentan buscar contraseñas de manera activa. Al descubrir una contraseña, se puede obtener acceso de manera potencial a varias cuentas para las que es posible que haya reutilizado la contraseña. La autenticación multifactor actúa como una capa adicional de seguridad para evitar que usuarios no autorizados accedan a dichas cuentas, incluso cuando se ha robado la contraseña. Las empresas utilizan autenticación multifactor para validar identidades de usuarios y brindar un acceso rápido y práctico a los usuarios autorizados.
+
+###¿Cuáles son los beneficios de la autenticación multifactor?
+###Reduce el riesgo de seguridad
+### * La autenticación multifactor reduce los riesgos derivados de errores humanos, contraseñas extraviadas y dispositivos perdidos.
+
+###Permite iniciativas digitales
+### * Las organizaciones pueden llevar a cabo iniciativas digitales con confianza. Las empresas utilizan autenticación multifactor para ayudar a proteger los datos de la organización y de los usuarios, de modo que puedan realizar interacciones y transacciones en línea de manera segura.
+
+###Mejora la respuesta de seguridad
+### * Las compañías pueden configurar un sistema de autenticación multifactor para enviar de manera activa una alerta en cuanto se detecten intentos de inicio de sesión sospechosos. Esto ayuda tanto a compañías como a individuos a responder más rápido a ciberataques, lo que reduce cualquier daño potencial.
