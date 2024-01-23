@@ -76,7 +76,7 @@ El nivel de seguridad en cualquier sistema se puede definir por la fortaleza de 
 ### Un servicio de un sistema de computación corriendo en un determinado puerto lógico.
 ### Sistemas y aplicaciones no actualizados o parcheados que presentan múltiples vulnerabilidades.
 #### Una red Wifi abierta.
-#### Un puerto abierto en un [firewall](https://www.bancosantander.es/glosario/firewall-cortafuegos).
+#### Un puerto abierto en un firewall.
 #### Un insuficiente o inexistente control de acceso físico a las instalaciones.
 #### La no aplicación de una política de gestión de contraseñas.
 
@@ -88,4 +88,19 @@ El nivel de seguridad en cualquier sistema se puede definir por la fortaleza de 
 Error de formato en cadenas: cuando las aplicaciones no validan los datos de entrada que introduce el usuario a las mismas, pudiendo ejecutar por ejemplo comandos o instrucciones que pueden permitir al atacante obtener datos confidenciales o dañar el sistema.
 #### Cross Site Scripting: se basa en que los atacantes incrustan scripts en páginas web legítimas afectadas por esta vulnerabilidad y por las que navega el usuario. Este introduce datos como por ejemplo, su usuario y su contraseña, pero no en la web legítima si no en la del atacante, que roba así sus datos.
 #### Inyección de SQL: cuando no se validan los datos de entrada a formularios que se comunican con bases de datos se podría ejecutar código SQL malicioso que por ejemplo permitiera obtener datos confidenciales o corromper los datos de las tablas.
+
+## amenaza
+### Una amenaza, en términos simples, * Consultor en Seguridad de la Información, Etek Internacional. es cualquier situación o evento que puede afectar la posibilidad de que las organiza- ciones o las personas puedan desarrollar sus actividades afectando directamente la información o los sistemas que la procesan.
+
+## impacto 
+
+### La Evaluación de Impacto de la Protección de Datos es una herramienta que determina el riesgo que existe de que los procesos de la organización impacten o comprometan la privacidad de los clientes, los empleados, o cualquier otra persona u organización sobre la que sea preciso recopilar, procesar o almacenar datos.
+
+### Así, se puede considerar la Evaluación como un tipo de [evaluación de riesgos](https://www.escuelaeuropeaexcelencia.com/2022/03/como-realizar-una-evaluacion-de-riesgos-basada-en-activos-en-iso-27001/). Como tal, la Evaluación clasifica los riesgos de acuerdo con los dos típicos criterios: probabilidad y gravedad del impacto.
+
+### Pero la Evaluación de Impacto de la Protección de Datos va un poco más allá de lo que lo haría cualquier evaluación de riesgos: ayuda a eliminar o mitigar riesgos, ajustando los procesos o sugiriendo procesos alternativos.
+
+### Los resultados de esta evaluación permiten a los [encargados del área de Seguridad de la Información tomar decisiones sobre acciones que no se hayan implementado y que contribuyan a asegurar la invulnerabilidad de la privacidad de las personas.
+
+### La Evaluación de Impacto de la Protección de Datos ayuda a las organizaciones a alcanzar la conformidad con estándares como ISO 27001, mejorar su reputación y ofrecer confianza a sus clientes y partes interesadas, además de reducir o eliminar el riesgo de sanciones por infracciones a las normas.
 
